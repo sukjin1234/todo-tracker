@@ -137,6 +137,11 @@
 	gap: 8px;
 }
 
+.todo-list-completed {
+	max-height: 280px;
+	overflow-y: auto;
+}
+
 .todo-item {
 	display: flex;
 	align-items: center;
@@ -159,14 +164,19 @@
 .todo-check {
 	width: 20px;
 	height: 20px;
+	min-width: 20px;
+	min-height: 20px;
+	padding: 0;
 	border: 2px solid var(--text-muted);
-	border-radius: 4px;
+	border-radius: var(--radius-s, 4px);
 	background: none;
 	cursor: pointer;
 	flex-shrink: 0;
 	display: flex;
 	align-items: center;
 	justify-content: center;
+	box-sizing: border-box;
+	appearance: none;
 	transition: border-color 0.2s;
 }
 

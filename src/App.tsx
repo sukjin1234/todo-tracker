@@ -113,7 +113,7 @@ export default function App({ dataManager }: AppProps) {
 			{completedTodos.length > 0 && (
 				<div className="todo-section">
 					<h2 className="todo-section-title">Completed</h2>
-					<div className="todo-list">
+					<div className="todo-list todo-list-completed">
 						{completedTodos.map(todo => (
 							<TodoItem
 								key={todo.id}

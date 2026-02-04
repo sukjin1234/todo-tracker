@@ -1,0 +1,10 @@
+{
+	"id": "todo-tracker",
+	"name": "할일 관리",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Obsidian에서 할일을 관리하는 플러그인",
+	"author": "sukjin1234",
+	"authorUrl": "https://github.com/sukjin1234",
+	"isDesktopOnly": false
+}

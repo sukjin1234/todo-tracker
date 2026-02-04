@@ -1,0 +1,289 @@
+.todo-tracker-container {
+	--todo-bg: var(--background-primary);
+	--todo-bg-card: var(--background-secondary);
+	--todo-border: var(--background-modifier-border);
+	--todo-text: var(--text-normal);
+	--todo-muted: var(--text-muted);
+	--todo-low: #10b981;
+	--todo-medium: #f59e0b;
+	--todo-high: #ef4444;
+	--todo-accent: var(--interactive-accent);
+}
+
+.todo-tracker {
+	padding: 20px;
+	max-width: 600px;
+	margin: 0 auto;
+}
+
+.todo-header {
+	margin-bottom: 24px;
+}
+
+.todo-title {
+	font-size: 24px;
+	font-weight: 700;
+	color: var(--text-normal);
+	margin: 0 0 8px 0;
+}
+
+.todo-subtitle {
+	font-size: 14px;
+	color: var(--text-muted);
+	margin: 0;
+}
+
+.todo-form {
+	margin-bottom: 24px;
+}
+
+.todo-input-row {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.todo-input {
+	flex: 1;
+	padding: 12px 16px;
+	background-color: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 8px;
+	color: var(--text-normal);
+	font-size: 14px;
+}
+
+.todo-input:focus {
+	outline: none;
+	border-color: var(--interactive-accent);
+}
+
+.todo-input::placeholder {
+	color: var(--text-faint);
+}
+
+.todo-priority-btns {
+	display: flex;
+	gap: 4px;
+	padding: 4px;
+	background-color: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 8px;
+}
+
+.todo-prio-btn {
+	width: 36px;
+	height: 36px;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	transition: opacity 0.2s;
+}
+
+.todo-prio-btn.low {
+	background-color: rgba(16, 185, 129, 0.3);
+}
+.todo-prio-btn.low.active {
+	background-color: #10b981;
+}
+
+.todo-prio-btn.medium {
+	background-color: rgba(245, 158, 11, 0.3);
+}
+.todo-prio-btn.medium.active {
+	background-color: #f59e0b;
+}
+
+.todo-prio-btn.high {
+	background-color: rgba(239, 68, 68, 0.3);
+}
+.todo-prio-btn.high.active {
+	background-color: #ef4444;
+}
+
+.todo-add-btn {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 12px 20px;
+	background-color: var(--interactive-accent);
+	color: var(--text-on-accent);
+	border: none;
+	border-radius: 8px;
+	font-size: 14px;
+	font-weight: 500;
+	cursor: pointer;
+}
+
+.todo-add-btn:hover {
+	opacity: 0.9;
+}
+
+.todo-section {
+	margin-bottom: 24px;
+}
+
+.todo-section-title {
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: var(--text-muted);
+	margin: 0 0 12px 0;
+}
+
+.todo-list {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.todo-item {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 14px 16px;
+	background-color: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 8px;
+	transition: border-color 0.2s;
+}
+
+.todo-item:hover {
+	border-color: var(--background-modifier-hover);
+}
+
+.todo-item.completed {
+	opacity: 0.7;
+}
+
+.todo-check {
+	width: 20px;
+	height: 20px;
+	border: 2px solid var(--text-muted);
+	border-radius: 4px;
+	background: none;
+	cursor: pointer;
+	flex-shrink: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: border-color 0.2s;
+}
+
+.todo-check:hover {
+	border-color: var(--interactive-accent);
+}
+
+.todo-check.checked {
+	border-color: var(--interactive-accent);
+	background-color: var(--interactive-accent);
+	color: white;
+}
+
+.todo-check-icon {
+	display: block;
+	font-size: 14px;
+	font-weight: bold;
+	line-height: 1;
+	color: white;
+}
+
+.todo-prio-bar {
+	width: 4px;
+	height: 28px;
+	border-radius: 2px;
+	flex-shrink: 0;
+}
+
+.todo-prio-bar.low {
+	background-color: #10b981;
+}
+.todo-prio-bar.medium {
+	background-color: #f59e0b;
+}
+.todo-prio-bar.high {
+	background-color: #ef4444;
+}
+
+.todo-item.completed .todo-prio-bar {
+	opacity: 0.5;
+}
+
+.todo-text {
+	flex: 1;
+	color: var(--text-normal);
+	font-size: 14px;
+}
+
+.todo-item.completed .todo-text {
+	color: var(--text-muted);
+	text-decoration: line-through;
+}
+
+.todo-prio-actions {
+	display: flex;
+	gap: 4px;
+	opacity: 0;
+	transition: opacity 0.2s;
+}
+
+.todo-item:hover .todo-prio-actions {
+	opacity: 1;
+}
+
+.todo-prio-dot {
+	width: 24px;
+	height: 24px;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: opacity 0.2s;
+}
+
+.todo-prio-dot.low {
+	background-color: rgba(16, 185, 129, 0.3);
+}
+.todo-prio-dot.low:hover,
+.todo-prio-dot.low.active {
+	background-color: #10b981;
+}
+
+.todo-prio-dot.medium {
+	background-color: rgba(245, 158, 11, 0.3);
+}
+.todo-prio-dot.medium:hover,
+.todo-prio-dot.medium.active {
+	background-color: #f59e0b;
+}
+
+.todo-prio-dot.high {
+	background-color: rgba(239, 68, 68, 0.3);
+}
+.todo-prio-dot.high:hover,
+.todo-prio-dot.high.active {
+	background-color: #ef4444;
+}
+
+.todo-delete {
+	background: none;
+	border: none;
+	color: var(--text-muted);
+	cursor: pointer;
+	padding: 4px;
+	opacity: 0;
+	transition: opacity 0.2s, color 0.2s;
+}
+
+.todo-item:hover .todo-delete {
+	opacity: 1;
+}
+
+.todo-delete:hover {
+	color: #ef4444;
+}
+
+.todo-empty {
+	text-align: center;
+	padding: 48px 20px;
+	color: var(--text-muted);
+}
